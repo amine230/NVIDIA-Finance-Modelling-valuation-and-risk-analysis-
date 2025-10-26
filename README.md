@@ -1,0 +1,2 @@
+# NVIDIA-Finance-Modelling-valuation-and-risk-analysis-
+ a comprehensive Financial Modeling, Valuation, and Risk Analysis Project on NVIDIA, exploring its performance, market position, and intrinsic value. 3 Financial Statements + Full Financial Modeling  Common-Size Statements &amp; Ratio Analysis   ,Beta &amp; Adjusted Beta Calculation  ,DCF Valuation &amp; Comparable Company Analysis ,Football Field Analysis  
